@@ -54,31 +54,31 @@ The global observability and SIEM market is valued at over **$25B+** and growing
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   **High-performance Rust-based observability pipeline**—features Vector Remap Language (VRL) transforms and sinks to Datadog, Splunk, Dynatrace, Elasticsearch, and more. **Best for**: teams wanting programmable transforms and high-throughput telemetry routing.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   **Unified XDR and SIEM protection for endpoints and cloud workloads**—includes log data analysis, intrusion detection, vulnerability detection, and native integrations with Slack, PagerDuty, Jira, and VirusTotal. **Best for**: organizations wanting an open-source enterprise SIEM/XDR with broad endpoint coverage.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Community-driven, Apache 2.0-licensed search and analytics suite**—powers distributed log analytics, observability dashboards, and security analytics with OTel, Fluent Bit, and Data Prepper integrations. **Best for**: teams building a scalable, self-hosted observability and SIEM backend.
 
-- **[Sigma](https://github.com/sigmahq/sigma)** [![GitHub stars](https://img.shields.io/github/stars/sigmahq/sigma?style=social&color=white)](https://github.com/sigmahq/sigma/stargazers)  
+- **[Sigma](https://github.com/sigmahq/sigma)** [![GitHub_Stars](https://img.shields.io/github/stars/sigmahq/sigma?style=social&color=white)](https://github.com/sigmahq/sigma/stargazers)  
   **Generic signature format for SIEM systems**—provides thousands of community-maintained detection rules that convert into queries for Splunk, Elastic, Sentinel, QRadar, and LogTide. **Best for**: detection engineering teams standardizing cross-platform threat detection rules.
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   **Lightweight C-based log, metrics, and traces processor (CNCF graduated)**—ships with 70+ input, filter, and output plugins for Kubernetes, cloud, and SIEM destinations. **Best for**: Kubernetes and resource-constrained environments needing fast telemetry collection.
 
-- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
   **Vendor-neutral telemetry pipeline with 100+ receivers, processors, and exporters**—the foundational open-source standard that commercial observability and security platforms build on. **Best for**: teams building vendor-neutral observability pipelines.
 
-- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub_Stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
   **Open-source SOAR (Security Orchestration, Automation, and Response) platform**—connects SIEMs, ticketing, threat intel, and EDR tools using OpenAPI-driven workflows. **Best for**: SOC teams automating alert triage and security response across tools.
 
-- **[LogTide](https://github.com/logtide-dev/logtide)** [![GitHub stars](https://img.shields.io/github/stars/logtide-dev/logtide?style=social&color=white)](https://github.com/logtide-dev/logtide/stargazers)  
+- **[LogTide](https://github.com/logtide-dev/logtide)** [![GitHub_Stars](https://img.shields.io/github/stars/logtide-dev/logtide?style=social&color=white)](https://github.com/logtide-dev/logtide/stargazers)  
   **Open-source observability platform and SIEM**—unified logs, traces, and metrics with built-in security detection, native **Sigma rules engine**, PII masking, and multi-engine storage (TimescaleDB, ClickHouse, MongoDB). **Best for**: teams wanting a self-hosted observability platform with built-in SIEM.
 
-- **[Argus](https://github.com/precious112/Argus)** [![GitHub stars](https://img.shields.io/github/stars/precious112/Argus?style=social&color=white)](https://github.com/precious112/Argus/stargazers)  
+- **[Argus](https://github.com/precious112/Argus)** [![GitHub_Stars](https://img.shields.io/github/stars/precious112/Argus?style=social&color=white)](https://github.com/precious112/Argus/stargazers)  
   **AI-native observability platform with built-in ReAct agent**—18+ autonomous investigation tools for logs, metrics, traces, and security scanning, with token budget management and LLM-agnostic support. **Best for**: teams wanting AI-assisted observability with natural-language investigation.
 
 - **[CNSL (Correlated Network Security Layer)](https://pypi.org/project/cnsl/)**  
@@ -118,3 +118,12 @@ Let's make integration choices more open, connector-aware, and honestly scoped.
 Thank you for exploring **Awesome Observability & Security Integrations**! If this curated list helped you evaluate integration catalogs, telemetry pipelines, or open-source SIEM/SOAR tools, please consider **starring, forking, and sharing** the repository with your team.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Observability-Security-Integrations&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Observability-Security-Integrations_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Observability-Security-Integrations_growth.svg">
+  </picture>
+</a>
