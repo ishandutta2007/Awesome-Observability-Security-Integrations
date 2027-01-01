@@ -1,6 +1,6 @@
 # Awesome-Observability-Security-Integrations
 
-# Top Observability & Security Integrations Ecosystem
+## Top Observability & Security Integrations Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Integration Catalogs, Telemetry Pipelines & Self-Hosted Security Platforms*  
