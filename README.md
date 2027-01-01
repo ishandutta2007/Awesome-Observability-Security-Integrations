@@ -1,9 +1,19 @@
-# Awesome-Observability-Security-Integrations
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Observability &amp; Security Integrations — Integration Catalogs, Telemetry Pipelines, and Self-Hosted SIEM/SOAR" width="100%" />
+</p>
 
-## Top Observability & Security Integrations Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Integration Catalogs, Telemetry Pipelines & Self-Hosted Security Platforms*  
+# 🛡️ Awesome Observability & Security Integrations
+
+## 🌐 Top Observability, SIEM & Security Integrations Ecosystem
+
+**Curated List of SaaS Integration Catalogs, Telemetry Pipelines & Open-Source GitHub Projects**  
+*Focused on Observability Integrations, Security Connectors, OpenTelemetry Pipelines & Self-Hosted SIEM/SOAR Platforms*  
 **Last updated: March 2026**
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Observability & Security Integrations**. These tools connect observability and security platforms to the rest of your stack—data sources, alert destinations, enrichment feeds, and automation endpoints—so telemetry flows in, alerts flow out, and investigations have the context they need without custom glue code.
@@ -14,64 +24,69 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Elastic Integration Hub](https://www.elastic.co/integrations)**  
-  **Broad catalog of integrations for logs, metrics, traces, and security**—connectors for cloud providers (Google Cloud, Microsoft Azure), security tools (CrowdStrike Falcon, SentinelOne, Palo Alto Networks, Check Point, Fortinet), identity providers (Okta, Microsoft Entra ID), productivity suites (Microsoft 365, Google Workspace, Slack, Teams, Jira), and databases (MongoDB, MySQL, PostgreSQL, Oracle) . **Data transformation**: Circle ingest processor, match & geo-match enrich processor, redact ingest processor . **Elastic Common Schema (ECS)** compatibility across integrations . **Connector Framework**: Connector API for building custom connectors; connectors for Azure Blob Storage, Box, Confluence, Dropbox, GitHub, Gmail, Google Cloud Storage, Google Drive, GraphQL, Jira, MongoDB, Microsoft SQL, MySQL, Network Drive, Notion, OneDrive, Oracle, Outlook, PostgreSQL, Redis, S3, Salesforce, ServiceNow, SharePoint, Slack, Teams, Zoom . **Best for**: Elastic users wanting the broadest set of pre-built connectors with ECS normalization—accepting that some advanced processors require Platinum/Enterprise subscriptions .
+The global observability and SIEM market is valued at over **$25B+** and growing rapidly as cloud-native architectures and AI workloads multiply telemetry volumes. The sector is **moderately fragmented**: large incumbent platforms (Datadog, Splunk, Dynatrace, Elastic) anchor enterprise spend with broad connector ecosystems, while specialized telemetry pipelines (Cribl) and detection-as-code SIEMs (Panther) compete on composability, routing efficiency, and cost control.
 
-- **[Datadog Developer Hub](https://docs.datadoghq.com/)**  
-  **Centralized catalog of Agent integrations, core integrations, libraries, and sample apps**—replaces resources previously spread across repositories and documentation . **Agent integrations**: extend the Datadog Agent by specifying data it can ingest, how it processes it, and where it sends it . **Core integrations**: Datadog-maintained for databases, cloud providers, messaging systems . **Libraries**: API and DogStatsD client libraries, APM and Continuous Profiler libraries, serverless client libraries, CLI tools, UI wrappers . **Sample apps**: growing collection to kick-start instrumentation . **Community**: learning resources on building integrations and joining the Developer Hub contributors . **Best for**: developers wanting to extend Datadog Agent or build custom integrations with official and community-contributed components .
+## ☁️ SaaS/Hosted Platforms
 
-- **[Splunkbase](https://splunkbase.splunk.com/)**  
-  **Large ecosystem of apps and add-ons for Splunk**—apps target specific data types and handle everything from configuring inputs to generating views . **Examples**: Splunk Add-on for Microsoft Windows, Splunk Add-on for Unix and Linux, Splunk DB Connect, Splunk Stream, Splunk Add-on for Amazon Web Services . **Best for**: Splunk customers wanting pre-built integrations for data ingestion and analysis—accepting varying support levels across community-contributed listings.
+| Platform | Key Capabilities & Best For | Company Size (Revenue / Valuation) | Starting Price | Free Tier Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog Developer Hub](https://docs.datadoghq.com/)** | Centralized catalog of Agent integrations, core integrations, DogStatsD/APM libraries, and sample apps. Best for developers extending Datadog Agent or building custom integrations. | `$45B market cap ($2.7B ARR)` | `$15/host/mo` (Pro, annual) | Free forever up to 5 hosts, 1-day metric retention |
+| **[Splunkbase](https://splunkbase.splunk.com/)** | Large ecosystem of apps and add-ons for Splunk (Windows, Linux, DB Connect, Stream, AWS) handling inputs to views. Best for Splunk customers wanting pre-built data ingestion apps. | `$28B acquisition ($4.2B ARR)` | `$15/host/mo` (Observability Cloud; Cloud SIEM quote-based) | 14-day free trial, up to 5 GB/day ingest, no CC required |
+| **[Dynatrace Hub](https://www.dynatrace.com/hub/)** | Integration catalog with AI observability focus—AI agents (Bedrock AgentCore, Pydantic AI), LLMs (OpenAI, Anthropic, Ollama), vector stores, and infrastructure. Best for AI/LLM observability. | `$16B market cap ($1.7B ARR)` | `~$7/host/mo` ($0.01/hr Foundation; ~$29/host/mo Infra) | 15-day free trial (no permanent free tier) |
+| **[Elastic Integration Hub](https://www.elastic.co/integrations)** | Broad catalog of connectors for cloud (GCP, Azure), security (CrowdStrike, SentinelOne, Palo Alto), identity (Okta, Entra ID), and ECS normalization. Best for Elastic users wanting pre-built connectors. | `$10B market cap ($1.5B ARR)` | `$99/mo` (Elastic Cloud Standard) | 14-day free trial (no permanent free tier) |
+| **[New Relic Instant Observability](https://newrelic.com/instant-observability)** | 798 quickstarts across AWS, Azure, Kubernetes, Infra, GenAI/LLM, and Security with single-command Guided Install. Best for one-click observability setups with pre-built dashboards. | `$6.5B acquisition ($1B+ ARR)` | `$49/user/mo` (Core user; `$0.40/GB` overage) | 100 GB/mo free ingest, 1 Full Platform User, unlimited Basic Users |
+| **[Cribl](https://cribl.io/)** | Observability pipeline (~2 PB/day scale) with 40+ new integrations, StreamAI gateway, MCP support, and Terraform provider. Best for routing/transforming telemetry across destinations. | `$3.5B valuation ($200M+ ARR)` | `$400/mo` ($4,800/yr up to 100 GB/day; `$0.27/GB` Cloud) | Up to 1 TB/day ingest, 1 worker group, 50 GB Cribl Lake |
+| **[Sumo Logic Cloud SIEM](https://www.sumologic.com/)** | App Catalog with hundreds of playbooks, enrichment feeds, notifications (Slack, PagerDuty), and custom script integrations. Best for SecOps teams orchestrating security response. | `$1.7B acquisition ($300M+ ARR)` | `$0.15/credit` (Essentials annual commitment) | 20 daily credits, 7-day log retention |
+| **[Chronosphere](https://chronosphere.io/)** | Partner Program with best-in-class ISVs (Arize, Checkly, Embrace, Polar Signals, Rootly) for composable observability. Best for enterprises wanting vendor choice without all-in-one compromises. | `$1.6B valuation` | `~$15,000/mo` ($180,000/yr AWS Marketplace baseline) | Guided PoC pilot via sales (no self-serve free tier) |
+| **[Panther](https://panther.com/)** | Security integrations for AWS, Okta, GitHub, AI/MCP servers, Anthropic org activity, Slack, and detection-as-code. Best for security teams needing broad log source coverage. | `$1.4B valuation` | `~$4,167/mo` ($50,000/yr per 1 TB/mo ingest) | Sales-guided PoC / demo (no self-serve free tier) |
+| **[Honeycomb](https://www.honeycomb.io/)** | Native OpenTelemetry support with integrations directory for AWS, HashiCorp, Prometheus, service meshes, and CI/CD. Best for OTel-standardized teams wanting high-cardinality observability. | `$50M+ est. rev ($150M+ raised)` | `$150/mo` (Pro, up to 50M events/mo) | Up to 20M events/mo, 100M data points, 2 triggers |
 
-- **[Dynatrace Hub](https://www.dynatrace.com/hub/)**  
-  **Integration catalog with AI observability focus**—integrations for AI agents (Amazon Bedrock AgentCore Gateway, AWS Strands Agents, Pydantic AI), model providers (Amazon Bedrock, Anthropic, Groq, Hugging Face, Ollama, OpenAI, Red Hat OpenShift AI, Together AI), data management and vector stores (Elasticsearch, LanceDB, Marqo, Milvus, Weaviate), and infrastructure/compute (LiteLLM) . **Best for**: Dynatrace customers wanting AI/LLM observability integrations alongside traditional infrastructure monitoring .
+## 🔓 Open-Source GitHub Projects
 
-- **[New Relic Instant Observability](https://newrelic.com/instant-observability)**  
-  **798 quickstarts across categories**—AWS (103), Application monitoring (115), Azure (107), Infrastructure & OS (270), Kubernetes & containers (27), Logging (26), Generative AI/LLM (13), Security (15), Prometheus (20) . **Guided Install**: install an agent with a single command and start monitoring logs and infrastructure in real time . **Best for**: New Relic customers wanting one-click observability setups with pre-built dashboards and alerts .
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+  **High-performance Rust-based observability pipeline**—features Vector Remap Language (VRL) transforms and sinks to Datadog, Splunk, Dynatrace, Elasticsearch, and more. **Best for**: teams wanting programmable transforms and high-throughput telemetry routing.
 
-- **[Cribl](https://cribl.io/)**  
-  **Observability pipeline with 40+ new integrations added in 2026**—27 sources and 14 destinations, on track for 100+ this year . **Three integration buckets**: AI inference/use-case data (OpenAI, Anthropic, Bedrock), telemetry sources (Okta, Microsoft Graph, F5 BIG-IP, Azure Event Hubs, AMQP), and tiered data architecture (Dell OneFS, Nutanix Objects, IBM Cloud Storage, StorageGRID) . **Platform scale**: Stream processes **~2 petabytes per day** (~100 GB/s) . **Agent-native**: MCP support, SDK, CLI, and Terraform provider (GA September 2026) for complete automation . **StreamAI**: enterprise AI gateway with intelligent model routing across models and providers . **Best for**: organizations wanting to reduce integration burden and route telemetry across destinations—accepting Cribl's commercial licensing .
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  **Unified XDR and SIEM protection for endpoints and cloud workloads**—includes log data analysis, intrusion detection, vulnerability detection, and native integrations with Slack, PagerDuty, Jira, and VirusTotal. **Best for**: organizations wanting an open-source enterprise SIEM/XDR with broad endpoint coverage.
 
-- **[Sumo Logic Cloud SIEM](https://www.sumologic.com/)**  
-  **Automations and integrations via App Catalog**—hundreds of pre-built playbooks, integrations, and use cases . **Integration types**: Enrichment (threat intelligence), Notification (Slack, PagerDuty, email), Custom (YAML, Perl, Python, PowerShell, Bash scripts), Daemons (background processes for data ingestion) . **Examples**: CrowdStrike, ServiceNow, Jira . **Best for**: security operations teams wanting a central location for orchestrating security response—accepting credit-based Flex pricing .
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  **Community-driven, Apache 2.0-licensed search and analytics suite**—powers distributed log analytics, observability dashboards, and security analytics with OTel, Fluent Bit, and Data Prepper integrations. **Best for**: teams building a scalable, self-hosted observability and SIEM backend.
 
-- **[Chronosphere](https://chronosphere.io/)**  
-  **Partner Program with best-in-class ISVs for composable observability**—integrates with Arize (LLM monitoring), Checkly (synthetic monitoring), Embrace (RUM), Polar Signals (continuous profiling), and Rootly (incident management) . **Philosophy**: rather than an "all-in-one" platform that falls short of the single-pane promise, Chronosphere integrates best-in-class depth across domains . **Best for**: enterprises wanting composable observability with vendor choice—accepting that you manage multiple vendor relationships .
+- **[Sigma](https://github.com/sigmahq/sigma)** [![GitHub stars](https://img.shields.io/github/stars/sigmahq/sigma?style=social&color=white)](https://github.com/sigmahq/sigma/stargazers)  
+  **Generic signature format for SIEM systems**—provides thousands of community-maintained detection rules that convert into queries for Splunk, Elastic, Sentinel, QRadar, and LogTide. **Best for**: detection engineering teams standardizing cross-platform threat detection rules.
 
-- **[Honeycomb](https://www.honeycomb.io/)**  
-  **Native OpenTelemetry support with dedicated integrations**—any system that can send data using OpenTelemetry is natively supported . **Integrations directory** covers AWS, HashiCorp, Prometheus, log forwarders, service meshes, build pipelines . **Community-contributed integrations** available on GitHub . **Best for**: teams standardized on OpenTelemetry wanting high-cardinality observability—accepting that Honeycomb is the backend, not the connector catalog .
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+  **Lightweight C-based log, metrics, and traces processor (CNCF graduated)**—ships with 70+ input, filter, and output plugins for Kubernetes, cloud, and SIEM destinations. **Best for**: Kubernetes and resource-constrained environments needing fast telemetry collection.
 
-- **[Panther](https://panther.com/)**  
-  **Security integrations for modern SOC operations**—log sources for AWS, Okta, GitHub, password managers, communication platforms, managed endpoints, Atlassian audit logs, cloud services, network traffic . **Alert destinations**, enrichment feeds (Google Threat Intelligence), cloud resources, and **MCP Servers** . **AI integrations**: monitor Anthropic organization activity, Slack workspace search, Notion workspace updates, Jira/Confluence actions, browser activity and DLP events . **Best for**: security teams wanting detection-as-code with broad log source coverage—accepting that Panther is a SIEM, not a general observability platform .
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+  **Vendor-neutral telemetry pipeline with 100+ receivers, processors, and exporters**—the foundational open-source standard that commercial observability and security platforms build on. **Best for**: teams building vendor-neutral observability pipelines.
 
-## Open-Source GitHub Projects
+- **[Shuffle](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+  **Open-source SOAR (Security Orchestration, Automation, and Response) platform**—connects SIEMs, ticketing, threat intel, and EDR tools using OpenAPI-driven workflows. **Best for**: SOC teams automating alert triage and security response across tools.
 
-- **[LogTide](https://github.com/logtide-dev/logtide)**  
-  **Open-source observability platform and SIEM**—unified logs, traces, and metrics with built-in security detection . **Multi-engine storage**: TimescaleDB (standard), ClickHouse (massive scale), or MongoDB (flexibility) . **SIEM & incident management**: native **Sigma rules engine** for real-time threat detection, detectors, MITRE ATT&CK coverage, optional risk score, incidents as cases, IP reputation from IPsum and NetAPI honeypot feed . **PII masking**: mask, redact, or hash sensitive data before storage . **Audit logs**: track user and system actions for SOC2/GDPR compliance . **OpenTelemetry native**: OTLP support over HTTP and gRPC for logs, traces, and metrics . **Log parsing pipelines**: 6 built-in parsers (nginx, apache, syslog, logfmt, Odoo, JSON) with GeoIP enrichment; YAML import/export . **Browser SDK**: Web Vitals (LCP, INP, CLS), user session tracking, click/network breadcrumbs . **Best for**: teams wanting a self-hosted observability platform with built-in SIEM and Sigma rule detection—accepting multi-engine storage operational overhead .
+- **[LogTide](https://github.com/logtide-dev/logtide)** [![GitHub stars](https://img.shields.io/github/stars/logtide-dev/logtide?style=social&color=white)](https://github.com/logtide-dev/logtide/stargazers)  
+  **Open-source observability platform and SIEM**—unified logs, traces, and metrics with built-in security detection, native **Sigma rules engine**, PII masking, and multi-engine storage (TimescaleDB, ClickHouse, MongoDB). **Best for**: teams wanting a self-hosted observability platform with built-in SIEM.
 
-- **[Argus](https://github.com/precious112/Argus)**  
-  **AI-native observability platform with built-in ReAct agent**—replaces dashboards with conversation . **AI agent**: 18+ tools for autonomous investigation—reads logs, queries metrics, traces requests, correlates errors, proposes remediation actions (with human approval before execution) . **Full-stack**: logs, metrics, traces, errors, and security in one place . **Security scanning**: brute-force login detection, open port scanning, suspicious process identification, file permission auditing . **Smart alerting**: rules engine with Slack, email, and webhook delivery; AI-enhanced alert summaries . **Token budget management**: daily/hourly limits, priority reserves, cost analytics dashboard . **LLM-agnostic**: OpenAI, Anthropic, Gemini, Google Vertex AI—swap providers with one config change . **Tech stack**: Python/FastAPI/SQLAlchemy agent server; SQLite operational DB; DuckDB time-series DB . **Best for**: teams wanting AI-assisted observability with natural-language investigation—accepting that AI token costs require budget management .
+- **[Argus](https://github.com/precious112/Argus)** [![GitHub stars](https://img.shields.io/github/stars/precious112/Argus?style=social&color=white)](https://github.com/precious112/Argus/stargazers)  
+  **AI-native observability platform with built-in ReAct agent**—18+ autonomous investigation tools for logs, metrics, traces, and security scanning, with token budget management and LLM-agnostic support. **Best for**: teams wanting AI-assisted observability with natural-language investigation.
 
 - **[CNSL (Correlated Network Security Layer)](https://pypi.org/project/cnsl/)**  
-  **Self-hosted SIEM for Linux with multi-source correlation**—correlates SSH, web, database, and firewall signals to detect attacks no single log source can see alone . **Detection**: SSH brute-force, credential breach, credential stuffing, web scanner/exploit paths, honeypot port probes, privilege escalation, file tampering, behavioral anomalies (IsolationForest ML) . **Kill chain tracking**: per-IP attack progression across 7 stages (Recon to Actions), confidence score (0-100%), SQLite persistence . **Response**: iptables/ipset auto-block with configurable auto-unblock timer; honeypot redirect to fake Ubuntu shell . **Intelligence**: GeoIP enrichment (MaxMind offline or ip-api.com fallback); ECS-compatible event schema, CEF export for ArcSight/Splunk . **Compliance**: PDF/HTML reports for SOC2, ISO27001, PCI-DSS . **Best for**: Linux security teams wanting multi-source correlation and automated blocking—accepting that it is Linux-focused and single-host .
-
-### Additional Strong Open-Source Options
-
-- **OpenTelemetry Collector** — Vendor-neutral telemetry pipeline with 100+ receivers and exporters—the foundation for many commercial integrations . **Best for**: teams building custom observability pipelines with open-source components.
-- **Vector** — High-performance Rust-based observability pipeline with VRL transforms and sinks to Datadog, Splunk, Dynatrace, and more. **Best for**: teams wanting programmable transforms and high-throughput routing.
-- **Fluent Bit** — Lightweight C-based log processor with 70+ plugins—CNCF graduated. **Best for**: Kubernetes and resource-constrained environments needing log collection.
+  **Self-hosted SIEM for Linux with multi-source correlation**—correlates SSH, web, database, and firewall signals with 7-stage kill-chain tracking, IsolationForest ML anomaly detection, and automated `iptables`/`ipset` blocking. **Best for**: Linux security teams wanting single-host multi-source correlation.
 
 **Frameworks for building custom systems**: For **a self-hosted observability platform with built-in SIEM and Sigma rules**, **LogTide** provides unified logs, traces, and metrics with multi-engine storage—accepting operational overhead . For **AI-native observability with natural-language investigation**, **Argus** provides a ReAct agent with 18+ tools and full-stack monitoring—accepting token budget management . For **Linux security correlation and automated blocking**, **CNSL** provides multi-source attack detection with kill-chain tracking . For **vendor-neutral telemetry pipelines**, **OpenTelemetry Collector** provides the foundation that commercial platforms build on . **No open-source project matches Elastic Integration Hub's broad connector catalog** or **Datadog Developer Hub's Agent integration ecosystem**—those are commercial platform capabilities .
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -80,7 +95,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Integration catalogs vs. observability platforms vs. security platforms are distinct**: **Elastic Integration Hub**, **Datadog Developer Hub**, and **Splunkbase** are **integration catalogs**—they provide pre-built connectors for data ingestion and alerting . **LogTide**, **Argus**, and **CNSL** are **self-hosted platforms**—they provide the observability/SIEM engine but fewer pre-built connectors . **Cribl** is a **pipeline**—it routes and transforms telemetry between sources and destinations . These solve different problems and are often combined.
@@ -91,5 +106,15 @@ Star the repo if you find it useful!
 
 ---
 
-**Made for platform engineers, security architects, and observability teams evaluating integration catalogs and self-hosted observability/security platforms.**  
+**Made for platform engineers, security architects, and observability teams evaluating integration catalogs, telemetry pipelines, and self-hosted SIEM/SOAR platforms.**  
 Let's make integration choices more open, connector-aware, and honestly scoped.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-Security-Integrations&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-Security-Integrations&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Observability & Security Integrations**! If this curated list helped you evaluate integration catalogs, telemetry pipelines, or open-source SIEM/SOAR tools, please consider **starring, forking, and sharing** the repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
